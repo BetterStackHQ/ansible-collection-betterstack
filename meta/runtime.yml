@@ -1,0 +1,8 @@
+---
+requires_ansible: ">=2.15.0"
+action_groups:
+  cloud:
+  - firewall
+  - server
+  - ssh_key
+  - volume

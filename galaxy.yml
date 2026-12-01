@@ -1,0 +1,19 @@
+---
+namespace: betterstack
+name: betterstack
+version: 1.5.5
+readme: README.md
+authors:
+- Better Stack
+description: Manage Better Stack with Ansible.
+license:
+- Apache-2.0
+tags:
+- betterstack
+- cloud
+dependencies: {}
+repository: https://github.com/BetterStackHQ/ansible-collection-betterstack
+documentation: https://betterstack.com/docs/cloud/getting-started/ansible/
+homepage: https://betterstack.com/
+build_ignore:
+- "*.tar.gz"
