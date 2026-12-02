@@ -1,7 +1,7 @@
 ---
 namespace: betterstack
 name: betterstack
-version: 1.5.7
+version: 1.5.8
 readme: README.md
 authors:
 - Better Stack
