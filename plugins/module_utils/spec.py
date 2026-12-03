@@ -4,7 +4,7 @@ from __future__ import absolute_import, division, print_function
 
 __metaclass__ = type
 
-VERSION = "1.5.10"
+VERSION = "1.5.11"
 
 APIS = {
     "cloud": {
@@ -52,7 +52,7 @@ APIS = {
             "detail_paths": {
                 "code": ["error", "code"],
                 "details": ["error", "details"],
-                "first_purchase": ["error", "first_purchase"],
+                "payment": ["error", "payment"],
             },
         },
     },
