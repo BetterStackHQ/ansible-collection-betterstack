@@ -4,7 +4,7 @@ from __future__ import absolute_import, division, print_function
 
 __metaclass__ = type
 
-VERSION = "1.5.11"
+VERSION = "1.5.12"
 
 APIS = {
     "cloud": {
@@ -263,6 +263,7 @@ RESOURCES = {
             "ai_engineer_access",
             "vulnerability_monitoring",
             "observability",
+            "nested_virtualization",
             "reserved_ip_ids",
             "public_ipv4",
             "cloudflare_records",
@@ -285,6 +286,7 @@ RESOURCES = {
             "ai_engineer_access",
             "vulnerability_monitoring",
             "observability",
+            "nested_virtualization",
             "reserved_ip_ids",
             "public_ipv4",
             "cloudflare_records",
@@ -333,6 +335,9 @@ RESOURCES = {
                 "unordered": False,
             },
             "observability": {
+                "unordered": False,
+            },
+            "nested_virtualization": {
                 "unordered": False,
             },
             "cloudflare_records": {
@@ -388,6 +393,9 @@ RESOURCES = {
                 "type": "bool",
             },
             "observability": {
+                "type": "bool",
+            },
+            "nested_virtualization": {
                 "type": "bool",
             },
             "reserved_ip_ids": {

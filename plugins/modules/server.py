@@ -67,6 +67,12 @@ options:
     - The server's name. Must be unique among your organization's servers that aren't C(destroyed) or C(terminated).
     type: str
     required: true
+  nested_virtualization:
+    description:
+    - Whether the server can run its own virtual machines. Requires a server type with dedicated AMD CPUs, and a C(nested_virtualization) limit of C(1) in Get your quotas. Can't be changed after the server is created.
+    - Can't be changed after the server is created.
+    - The module sets it only when it creates the server. A task that asks for another value later leaves it as it is and warns.
+    type: bool
   network_ids:
     description:
     - The IDs of private networks to attach. Each network must belong to the server's team. To change them later, use Attach a network or Detach a network.
