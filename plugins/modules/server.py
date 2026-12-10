@@ -15,9 +15,7 @@ author:
 options:
   ai_engineer_access:
     description:
-    - Whether the Better Stack AI Engineer can sign in to the server over SSH. Can't be changed after the server is created.
-    - Can't be changed after the server is created.
-    - The module sets it only when it creates the server. A task that asks for another value later leaves it as it is and warns.
+    - Whether the Better Stack AI Engineer can run commands on the server.
     type: bool
   api_token:
     description:

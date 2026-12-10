@@ -4,7 +4,7 @@ from __future__ import absolute_import, division, print_function
 
 __metaclass__ = type
 
-VERSION = "2.0.1"
+VERSION = "2.1.0"
 
 APIS = {
     "cloud": {
@@ -295,7 +295,7 @@ RESOURCES = {
             "user_data",
             "term",
         ],
-        "update_inputs": ["name", "term", "subdomain", "vulnerability_monitoring", "metadata"],
+        "update_inputs": ["name", "term", "subdomain", "ai_engineer_access", "vulnerability_monitoring", "metadata"],
         "create_required": ["team_id", "name", "server_type", "image"],
         "fields": {
             "team_id": {
