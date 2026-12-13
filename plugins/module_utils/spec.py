@@ -4,7 +4,7 @@ from __future__ import absolute_import, division, print_function
 
 __metaclass__ = type
 
-VERSION = "2.2.1"
+VERSION = "3.0.0"
 
 APIS = {
     "cloud": {
@@ -624,8 +624,8 @@ RESOURCES = {
                 },
             },
         },
-        "options": ["name", "size_gb", "server_id", "volume_type", "format", "auto_mount", "metadata"],
-        "create_inputs": ["name", "size_gb", "server_id", "volume_type", "format", "auto_mount", "metadata"],
+        "options": ["name", "size_gb", "server_id", "team_id", "volume_type", "format", "auto_mount", "metadata"],
+        "create_inputs": ["name", "size_gb", "server_id", "team_id", "volume_type", "format", "auto_mount", "metadata"],
         "update_inputs": ["name", "metadata"],
         "create_required": ["name", "size_gb", "server_id"],
         "fields": {
@@ -636,6 +636,9 @@ RESOURCES = {
                 "unordered": False,
             },
             "server_id": {
+                "unordered": False,
+            },
+            "team_id": {
                 "unordered": False,
             },
             "volume_type": {
@@ -660,6 +663,9 @@ RESOURCES = {
                 "type": "int",
             },
             "server_id": {
+                "type": "str",
+            },
+            "team_id": {
                 "type": "str",
             },
             "volume_type": {

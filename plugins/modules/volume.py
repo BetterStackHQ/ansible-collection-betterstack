@@ -77,6 +77,12 @@ options:
     - present
     - absent
     default: present
+  team_id:
+    description:
+    - The ID of the server's team. Required with a global API token. A team API token uses its own team when you leave it out. Get the team ID via List teams.
+    - Must be the team of the server you create the volume on. Keep it unchanged when you attach the volume to a server in another team.
+    - The module sets it only when it creates the volume. A task that asks for another value later leaves it as it is and warns.
+    type: str
   volume_type:
     description:
     - The kind of storage, always C(nvme).
