@@ -131,7 +131,7 @@ options:
     default: present
   subdomain:
     description:
-    - Whether to give the server a free subdomain, C(<server-name>.onbetterstack.com).
+    - Whether to give the server a free subdomain, C(<server-name>.onbetterstack.com), with HTTPS from Cloudflare. Cloudflare connects to the server over HTTP on port 80, so redirecting this name to HTTPS on the server causes a redirect loop. To use your own certificate, use your own domain.
     - An update adds or removes the subdomain.
     type: bool
   team_id:
