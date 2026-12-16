@@ -4,7 +4,7 @@ from __future__ import absolute_import, division, print_function
 
 __metaclass__ = type
 
-VERSION = "3.1.9"
+VERSION = "3.1.10"
 
 APIS = {
     "cloud": {
